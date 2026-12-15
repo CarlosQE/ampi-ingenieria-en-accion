@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="description" content="Ampi: Ingeniería en Acción. Juego de plataformas y puzles de INSEIN sobre seguridad eléctrica y protección contra incendios.">
+<title>Ampi: Ingeniería en Acción · INSEIN</title>
+<meta name="claude:search" content="Juego de plataformas y puzles en pixel art de 8 bits donde una pinza amperimétrica llamada Ampi resuelve tres niveles de seguridad eléctrica y protección contra incendios. El jugador mide circuitos, opera tableros, usa candado de bloqueo, elige extintores y evita el humo. Cada objeto abre una ficha educativa con la norma de referencia (NFPA, OSHA, ANSI, IEC).">
+
+<link rel="icon" href="assets/insein-icono-64.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="320" height="180" aria-label="Juego Ampi"></canvas>
+  <div id="ui"></div>
+</div>
+<div id="rotate"><div>⟳</div><p>Gira tu teléfono para jugar en horizontal.</p></div>
+<div id="touch" aria-hidden="true">
+  <div class="pad left">
+    <button data-k="left">◀</button><button data-k="down">▼</button><button data-k="right">▶</button>
+  </div>
+  <div class="pad right">
+    <button data-k="use">F</button><button data-k="act">E</button><button data-k="jump">▲</button>
+  </div>
+  <button class="pause" data-k="esc">II</button>
+</div>
+<script src="js/font.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/content.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/music.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
